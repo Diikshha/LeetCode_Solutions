@@ -9,7 +9,7 @@ class Solution {
             }
         }
         if(index==-1){
-            reverse(nums,0,n-1);
+            reverse(nums, 0, n-1);
             return;
         }
         for(int i=n-1;i>index;i--){
