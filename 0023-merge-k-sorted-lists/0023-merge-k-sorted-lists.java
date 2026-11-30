@@ -20,7 +20,7 @@ class Solution {
         ListNode curr = dummy;
         while(!pq.isEmpty()){
             ListNode smallest = pq.remove();
-            curr.next = smallest;
+            curr.next=smallest;
             curr=curr.next;
             if(smallest.next!=null){
                 pq.add(smallest.next);
