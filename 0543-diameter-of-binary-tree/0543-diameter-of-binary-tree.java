@@ -15,7 +15,7 @@
  */
 class Solution {
     public int diameterOfBinaryTree(TreeNode root) {
-        int[] diameter = {0};
+        int[] diameter={0};
         tree(root, diameter);
         return diameter[0];
     }
@@ -26,6 +26,6 @@ class Solution {
         int lh = tree(root.left, diameter);
         int rh = tree(root.right, diameter);
         diameter[0] = Math.max(diameter[0], lh+rh);
-        return 1+Math.max(lh,rh);
+        return 1+Math.max(lh, rh);
     }
 }
