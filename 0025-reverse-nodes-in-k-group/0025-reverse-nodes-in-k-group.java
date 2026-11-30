@@ -10,8 +10,8 @@
  */
 class Solution {
     public ListNode reverseKGroup(ListNode head, int k) {
-        ListNode dummy = new ListNode(0);
-        ListNode groupPrev=dummy;
+        ListNode dummy  = new ListNode(0);
+        ListNode groupPrev = dummy;
         dummy.next=head;
         while(true){
             ListNode knode = findKNode(groupPrev, k);
@@ -28,13 +28,13 @@ class Solution {
                 curr=temp;
             }
             ListNode temp = groupPrev.next;
-            groupPrev.next=knode;
+            groupPrev.next = knode;
             groupPrev=temp;
         }
         return dummy.next;
     }
     private ListNode findKNode(ListNode curr, int k){
-        while(k>0 && curr!=null){
+        while(curr!=null && k>0){
             curr=curr.next;
             k--;
         }
