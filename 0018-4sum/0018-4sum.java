@@ -14,9 +14,9 @@ class Solution {
                 int left=j+1;
                 int right=n-1;
                 while(left<right){
-                    long sum = (long) nums[i]+nums[j]+nums[left]+nums[right];
+                    long sum = (long) nums[left]+nums[right]+nums[i]+nums[j];
                     if(sum==target){
-                        result.add(Arrays.asList(nums[i], nums[j], nums[left], nums[right]));
+                        result.add(Arrays.asList(nums[left], nums[right], nums[i], nums[j]));
                         while(left<right && nums[left]==nums[left+1]){
                             left++;
                         }
