@@ -2,7 +2,7 @@ class Solution {
     public int longestOnes(int[] nums, int k) {
         int left=0;
         int zero=0;
-        int maxLen=00;
+        int max=0;
         for(int i=0;i<nums.length;i++){
             if(nums[i]==0){
                 zero++;
@@ -13,8 +13,8 @@ class Solution {
                 }
                 left++;
             }
-            maxLen = Math.max(maxLen, i-left+1);
+            max = Math.max(max, i-left+1);
         }
-        return maxLen;
+        return max;
     }
 }
