@@ -6,18 +6,18 @@ class Solution {
         int rightmax=0;
         int max=0;
         while(left<right){
-            if(height[left]<height[right]){
-                if(height[left]>=leftmax){
+            if(height[left]<=height[right]){
+                if(height[left]>leftmax){
                     leftmax=height[left];
                 }
-                max+=leftmax-height[left];
+                max+=  leftmax - height[left];
                 left++;
             }
             else{
-                if(height[right]>=rightmax){
+                if(height[right]>rightmax){
                     rightmax = height[right];
                 }
-                max+=rightmax-height[right];
+                max += rightmax-height[right];
                 right--;
             }
         }
