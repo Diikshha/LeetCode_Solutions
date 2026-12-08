@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0051-n-queens) |
 | [0059-spiral-matrix-ii](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0075-sort-colors](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0078-subsets) |
@@ -324,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0090-subsets-ii) |
 | [0257-binary-tree-paths](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0257-binary-tree-paths) |
@@ -578,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0037-sudoku-solver) |
+| [0051-n-queens](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0051-n-queens) |
 ## Dancing Links
 |  |
 | ------- |
