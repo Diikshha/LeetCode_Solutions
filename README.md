@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0049-group-anagrams) |
 | [0059-spiral-matrix-ii](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0075-sort-colors](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0075-sort-colors) |
@@ -301,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0018-4sum) |
+| [0047-permutations-ii](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0268-missing-number) |
@@ -321,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0090-subsets-ii) |
 | [0257-binary-tree-paths](https://github.com/Diikshha/LeetCode_Solutions/tree/master/0257-binary-tree-paths) |
