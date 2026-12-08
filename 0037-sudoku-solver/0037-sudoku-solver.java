@@ -6,15 +6,13 @@ class Solution {
         for(int i=0;i<9;i++){
             for(int j=0;j<9;j++){
                 if(board[i][j]=='.'){
-                    for(char ch = '1';ch<='9';ch++){
-                        if(isValid(board,i,j,ch)){
-                            board[i][j]=ch;
+                    for(char c='1';c<='9';c++){
+                        if(isValid(board, i, j, c)){
+                            board[i][j]=c;
                             if(solve(board)){
                                 return true;
                             }
-                            else{
-                                board[i][j]='.';
-                            }
+                            board[i][j]='.';
                         }
                     }
                     return false;
@@ -23,24 +21,16 @@ class Solution {
         }
         return true;
     }
-    private boolean isValid(char[][] board, int row, int col, char ch){
+    private boolean isValid(char[][] board, int row, int col, int c){
         for(int i=0;i<9;i++){
-            if(board[row][i]==ch){
+            if(board[i][col]==c){
                 return false;
             }
-        }
-        for(int i=0;i<9;i++){
-            if(board[i][col]==ch){
+            if(board[row][i]==c){
                 return false;
             }
-        }
-        int startRow = (row/3)*3;
-        int startCol = (col/3)*3;
-        for(int i=startRow;i<startRow+3;i++){
-            for(int j=startCol;j<startCol+3;j++){
-                if(board[i][j]==ch){
-                    return false;
-                }
+            if(board[3*(row/3) + (i/3)] [3*(col/3) + (i%3)]==c){
+                return false;
             }
         }
         return true;
