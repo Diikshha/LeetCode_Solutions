@@ -5,10 +5,13 @@ class Solution {
         for(int i=0;i<n;i++){
             Arrays.fill(board[i],'.');
         }
-        solve(0, board, ans ,n);
+        boolean[] leftRow=new boolean[n];
+        boolean[] lower = new boolean[2*n-1];
+        boolean[] upper = new boolean[2*n-1];
+        solve(0,board, ans, leftRow, lower, upper, n);
         return ans;
     }
-    private void solve(int col, char[][] board, List<List<String>> ans, int n){
+    private void solve(int col, char[][] board, List<List<String>> ans, boolean[] leftRow, boolean[] lower, boolean[] upper, int n){
         if(col==n){
             List<String> temp = new ArrayList<>();
             for(int i=0;i<n;i++){
@@ -18,37 +21,17 @@ class Solution {
             return;
         }
         for(int row=0;row<n;row++){
-            if(isSafe(row, col, board, n)){
+            if(!leftRow[row] && !lower[row+col]&& !upper[n-1+col-row]){
                 board[row][col]='Q';
-                solve(col+1, board, ans, n);
+                leftRow[row]=true;
+                lower[row+col]=true;
+                upper[n-1+col-row]=true;
+                solve(col+1, board, ans, leftRow, lower, upper, n);
                 board[row][col]='.';
+                leftRow[row]=false;
+                lower[row+col]=false;
+                upper[n-1+col-row]=false;
             }
         }
-    }
-    private boolean isSafe(int row, int col, char[][] board, int n){
-        for(int i=0;i<col;i++){
-            if(board[row][i]=='Q'){
-                return false;
-            }
-        }
-        int r=row;
-        int c=col;
-        while(r>=0 && c>=0){
-            if(board[r][c]=='Q'){
-                return false;
-            }
-            r--;
-            c--;
-        }
-        r=row;
-        c=col;
-        while(r<n && c>=0){
-            if(board[r][c]=='Q'){
-                return false;
-            }
-            r++;
-            c--;
-        }
-        return true;
     }
 }
