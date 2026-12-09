@@ -1,25 +1,26 @@
 class Solution {
-    public List<List<Integer>> combinationSum2(int[] candidates, int target) {
+    public List<List<Integer>> combinationSum2(int[] nums, int target) {
         List<List<Integer>> ans = new ArrayList<>();
-        Arrays.sort(candidates);
-        backtrack(0,  candidates, target, ans, new ArrayList<>());
+        List<Integer> ds = new ArrayList<>();
+        Arrays.sort(nums);
+        combination(0, nums, target, ans, ds);
         return ans;
     }
-    private void backtrack(int index, int[] arr, int target, List<List<Integer>> ans, List<Integer> temp){
+    private void combination(int index, int[] nums, int target,List<List<Integer>> ans,  List<Integer> ds ){
         if(target==0){
-            ans.add(new ArrayList<>(temp));
+            ans.add(new ArrayList<>(ds));
             return;
         }
-        for(int i=index;i<arr.length;i++){
-            if(i>index && arr[i]==arr[i-1]){
+        for(int i=index;i<nums.length;i++){
+            if(i>index && nums[i]==nums[i-1]){
                 continue;
             }
-            if(arr[i]>target){
+            if(nums[i]>target){
                 break;
             }
-            temp.add(arr[i]);
-            backtrack(i+1,arr, target-arr[i], ans,temp);
-            temp.remove(temp.size()-1);
+            ds.add(nums[i]);
+            combination(i+1, nums, target-nums[i], ans, ds);
+            ds.remove(ds.size()-1);
         }
     }
 }
