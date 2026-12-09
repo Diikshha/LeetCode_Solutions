@@ -26,8 +26,6 @@ class Solution {
         if(left==true && right==true){
             return true;
         }
-        else{
-            return false;
-        }
+        return false;
     }
 }
