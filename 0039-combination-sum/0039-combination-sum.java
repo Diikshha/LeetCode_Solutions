@@ -2,7 +2,7 @@ class Solution {
     public List<List<Integer>> combinationSum(int[] nums, int target) {
         List<List<Integer>> ans = new ArrayList<>();
         List<Integer> ds = new ArrayList<>();
-        combination(0,nums,target,ans,ds);
+        combination(0, nums, target, ans, ds);
         return ans;
     }
     private void combination(int index, int[] nums, int target, List<List<Integer>> ans, List<Integer> ds){
