@@ -31,8 +31,8 @@ class Solution {
         while(!q.isEmpty()){
             Tuple tuple = q.poll();
             TreeNode node = tuple.node;
-            int x=tuple.row;
-            int y=tuple.col;
+            int x = tuple.row;
+            int y = tuple.col;
             if(!map.containsKey(x)){
                 map.put(x, new TreeMap<>());
             }
@@ -50,10 +50,9 @@ class Solution {
         List<List<Integer>> list = new ArrayList<>();
         for(TreeMap<Integer, PriorityQueue<Integer>> ys : map.values()){
             list.add(new ArrayList<>());
-            for(PriorityQueue<Integer> nodes : ys.values()){
-                while(!nodes.isEmpty()){
-                    System.out.println(nodes.peek());
-                    list.get(list.size()-1).add(nodes.poll());
+            for(PriorityQueue<Integer> node : ys.values()){
+                while(!node.isEmpty()){
+                    list.get(list.size()-1).add(node.poll());
                 }
             }
         }
