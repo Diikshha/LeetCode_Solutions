@@ -23,11 +23,11 @@ class Solution {
         q.offer(root);
         boolean flag=true;
         while(!q.isEmpty()){
-            int size=q.size();
-            List<Integer> temp = new ArrayList<>();
+            int size = q.size();
+            List<Integer> level = new ArrayList<>();
             for(int i=0;i<size;i++){
-                TreeNode node=q.poll();
-                temp.add(node.val);
+                TreeNode node = q.poll();
+                level.add(node.val);
                 if(node.left!=null){
                     q.offer(node.left);
                 }
@@ -36,9 +36,9 @@ class Solution {
                 }
             }
             if(!flag){
-                Collections.reverse(temp);
+                Collections.reverse(level);
             }
-            result.add(temp);
+            result.add(level);
             flag=!flag;
         }
         return result;
