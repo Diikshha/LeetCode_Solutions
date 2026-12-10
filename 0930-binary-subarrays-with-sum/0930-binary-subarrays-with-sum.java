@@ -1,23 +1,14 @@
 class Solution {
     public int numSubarraysWithSum(int[] nums, int goal) {
-        return atMost(nums, goal) - atMost(nums, goal-1);
-    }
-    private int atMost(int[] nums, int goal){
-        if(goal<0){
-            return 0;
-        }
-        int left=0;
-        int right=0;
-        int sum=0;
+        HashMap<Integer, Integer> map = new HashMap<>();
+        map.put(0,1);
+        int prefix=0;
         int count=0;
-        while(right<nums.length){
-            sum+=nums[right];
-            while(sum>goal){
-                sum-=nums[left];
-                left++;
-            }
-            count+=right-left+1;
-            right++;
+        for(int i=0;i<nums.length;i++){
+            prefix+=nums[i];
+            int remove=prefix-goal;
+            count+=map.getOrDefault(remove, 0);
+            map.put(prefix, map.getOrDefault(prefix,0)+1);
         }
         return count;
     }
