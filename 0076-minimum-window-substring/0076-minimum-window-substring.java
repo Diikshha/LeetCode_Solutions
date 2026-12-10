@@ -1,39 +1,41 @@
 class Solution {
     public String minWindow(String s, String t) {
-        if(s.length()<t.length()){
+        int n=s.length();
+        int m=t.length();
+        if(n<m){
             return "";
         }
-        HashMap<Character, Integer> targetMap = new HashMap<>();
-        HashMap<Character, Integer> windowMap = new HashMap<>();
-        for(char ch:t.toCharArray()){
-            targetMap.put(ch, targetMap.getOrDefault(ch,0)+1);
+        int[] hash = new int[128];
+        for(int i=0;i<m;i++){
+            hash[t.charAt(i)]++;
         }
-        int req = targetMap.size();
-        int formed=0;
         int left=0;
+        int right=0;
         int minLen = Integer.MAX_VALUE;
-        int startIndex=0;
-        for(int right=0;right<s.length();right++){
+        int startIndex=-1;
+        int count=m;
+        while(right<n){
             char ch = s.charAt(right);
-            windowMap.put(ch, windowMap.getOrDefault(ch,0)+1);
-            if(targetMap.containsKey(ch) && windowMap.get(ch).intValue()==targetMap.get(ch).intValue()){
-                formed++;
+            if(hash[ch]>0){
+                count--;
             }
-            while(formed==req){
-                int currentLen = right-left+1;
-                if(currentLen<minLen){
-                    minLen = currentLen;
+            hash[ch]--;
+            while(count==0){
+                int len=right-left+1;
+                if(len<minLen){
+                    minLen=len;
                     startIndex=left;
                 }
                 char leftChar = s.charAt(left);
-                windowMap.put(leftChar, windowMap.get(leftChar)-1);
-                if(targetMap.containsKey(leftChar) && windowMap.get(leftChar)<targetMap.get(leftChar)){
-                    formed--;
+                hash[leftChar]++;
+                if(hash[leftChar]>0){
+                    count++;
                 }
                 left++;
             }
+            right++;
         }
-        if(minLen==Integer.MAX_VALUE){
+        if(startIndex==-1){
             return "";
         }
         return s.substring(startIndex, startIndex+minLen);
