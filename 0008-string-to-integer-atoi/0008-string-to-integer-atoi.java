@@ -1,10 +1,10 @@
 class Solution {
     public int myAtoi(String s) {
-        if(s==null || s.length()==0){
+        if(s.length()==0 || s==null){
             return 0;
         }
-        int INT_MIN = Integer.MIN_VALUE;
         int INT_MAX = Integer.MAX_VALUE;
+        int INT_MIN = Integer.MIN_VALUE;
         int i=0;
         int n=s.length();
         while(i<n && s.charAt(i)==' '){
