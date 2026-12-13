@@ -1,23 +1,22 @@
 class Solution {
     public List<List<Integer>> permute(int[] nums) {
-        List<List<Integer>> ans = new ArrayList<>();
-        List<Integer> ds = new ArrayList<>();
-        boolean[] freq = new boolean[nums.length];
-        permu(nums, ans, ds, freq);
-        return ans;
+        List<List<Integer>> result = new ArrayList<>();
+        boolean[] used = new boolean[nums.length];
+        permu(nums, used, new ArrayList<>(), result);
+        return  result;
     }
-    private void permu(int[] nums, List<List<Integer>> ans,  List<Integer> ds , boolean[] freq){
+    private void permu(int[] nums, boolean[] used, List<Integer> ds, List<List<Integer>> result){
         if(ds.size()==nums.length){
-            ans.add(new ArrayList<>(ds));
+            result.add(new ArrayList<>(ds));
             return;
         }
         for(int i=0;i<nums.length;i++){
-            if(!freq[i]){
-                freq[i]=true;
+            if(!used[i]){
+                used[i]=true;
                 ds.add(nums[i]);
-                permu(nums, ans, ds, freq);
+                permu(nums, used, ds, result);
                 ds.remove(ds.size()-1);
-                freq[i]=false;
+                used[i]=false;
             }
         }
     }
