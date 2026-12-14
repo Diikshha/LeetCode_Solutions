@@ -14,7 +14,7 @@ class Solution {
         ListNode curr=dummy;
         while(list1!=null && list2!=null){
             if(list1.val>list2.val){
-                curr.next=list2;
+                curr.next = list2;
                 list2=list2.next;
             }
             else{
@@ -24,11 +24,11 @@ class Solution {
             curr=curr.next;
         }
         if(list1!=null){
-            curr.next = list1;
+            curr.next=list1;
             curr=curr.next;
         }
         else{
-            curr.next = list2;
+            curr.next=list2;
             curr=curr.next;
         }
         return dummy.next;
