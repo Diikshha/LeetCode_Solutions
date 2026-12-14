@@ -12,9 +12,9 @@ class Solution {
             reverse(nums, 0, n-1);
             return;
         }
-        for(int i=n-1;i>index;i--){
+        for(int i=n-1;i>=0;i--){
             if(nums[i]>nums[index]){
-                int temp=nums[i];
+                int temp = nums[i];
                 nums[i]=nums[index];
                 nums[index]=temp;
                 break;
@@ -24,7 +24,7 @@ class Solution {
     }
     private void reverse(int[] nums, int left, int right){
         while(left<=right){
-            int temp =nums[left];
+            int temp = nums[left];
             nums[left]=nums[right];
             nums[right]=temp;
             left++;
