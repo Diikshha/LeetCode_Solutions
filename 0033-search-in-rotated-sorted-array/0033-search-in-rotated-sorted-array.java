@@ -1,14 +1,14 @@
 class Solution {
-    public int search(int[] arr, int target) {
+    public int search(int[] nums, int target) {
         int left=0;
-        int right=arr.length-1;
+        int right=nums.length-1;
         while(left<=right){
             int mid = left+(right-left)/2;
-            if(arr[mid]==target){
+            if(nums[mid]==target){
                 return mid;
             }
-            else if(arr[left]<=arr[mid]){
-                if(arr[left]<=target && arr[mid]>target){
+            else if(nums[left]<=nums[mid]){
+                if(nums[left]<=target && nums[mid]>target){
                     right=mid-1;
                 }
                 else{
@@ -16,7 +16,7 @@ class Solution {
                 }
             }
             else{
-                if(arr[right]>=target && arr[mid]<target){
+                if(nums[mid]<target && nums[right]>=target){
                     left=mid+1;
                 }
                 else{
