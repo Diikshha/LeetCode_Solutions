@@ -3,7 +3,7 @@ class Solution {
         List<List<Integer>> result = new ArrayList<>();
         boolean[] used = new boolean[nums.length];
         permu(nums, used, new ArrayList<>(), result);
-        return  result;
+        return result;
     }
     private void permu(int[] nums, boolean[] used, List<Integer> ds, List<List<Integer>> result){
         if(ds.size()==nums.length){
@@ -14,7 +14,7 @@ class Solution {
             if(!used[i]){
                 used[i]=true;
                 ds.add(nums[i]);
-                permu(nums, used, ds, result);
+                permu(nums, used,ds, result);
                 ds.remove(ds.size()-1);
                 used[i]=false;
             }
