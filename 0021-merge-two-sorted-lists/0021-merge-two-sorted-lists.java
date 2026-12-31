@@ -25,11 +25,9 @@ class Solution {
         }
         if(list1!=null){
             curr.next=list1;
-            curr=curr.next;
         }
-        else{
+        if(list2!=null){
             curr.next=list2;
-            curr=curr.next;
         }
         return dummy.next;
     }
