@@ -14,20 +14,20 @@ class Solution {
         ListNode groupPrev=dummy;
         dummy.next=head;
         while(true){
-            ListNode knode = findK(groupPrev,k);
+            ListNode knode = findK(groupPrev, k);
             if(knode==null){
                 break;
             }
             ListNode groupNext = knode.next;
-            ListNode prev=groupNext;
+            ListNode prev = groupNext;
             ListNode curr = groupPrev.next;
             while(curr!=groupNext){
-                ListNode temp=curr.next;
+                ListNode temp = curr.next;
                 curr.next=prev;
                 prev=curr;
                 curr=temp;
             }
-            ListNode temp=groupPrev.next;
+            ListNode temp = groupPrev.next;
             groupPrev.next = knode;
             groupPrev=temp;
         }
