@@ -1,6 +1,6 @@
 class Solution {
     public String removeDuplicates(String s) {
-        Stack<Character> st = new Stack<>();
+        Stack<Character> st  =new Stack<>();
         for(int i=0;i<s.length();i++){
             char ch = s.charAt(i);
             if(!st.isEmpty() && st.peek()==ch){
@@ -10,10 +10,10 @@ class Solution {
                 st.push(ch);
             }
         }
-        StringBuilder result = new StringBuilder();
+        StringBuilder ans = new StringBuilder();
         while(!st.isEmpty()){
-            result.append(st.pop());
+            ans.append(st.pop());
         }
-        return result.reverse().toString();
+        return ans.reverse().toString();
     }
 }
