@@ -1,17 +1,18 @@
 class StockSpanner {
-    Stack<int[]> stack;
-
+    ArrayList<Integer> list;
     public StockSpanner() {
-        stack = new Stack<>();
+        list = new ArrayList<>();
     }
     
     public int next(int price) {
-        int span=1;
-        while(!stack.isEmpty() && stack.peek()[0]<=price){
-            span+=stack.pop()[1];
+        list.add(price);
+        int count=1;
+        int j=list.size()-2;
+        while(j>=0 && list.get(j)<=price){
+            count++;
+            j--;
         }
-        stack.push(new int[]{price, span});
-        return span;
+        return count;
     }
 }
 
